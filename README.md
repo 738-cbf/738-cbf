@@ -1,6 +1,6 @@
 Hi! I'm Cali :)
 
-I like experimenting with base model LLMs, designing UX, and managing my family of servers and self-hosted infrastructure.
+I like experimenting with base models, messing with UX, and managing my family of servers and self-hosted infrastructure.
 I also enjoy tinkering with old RISC-based systems (PowerPC, SPARC, MIPS), and creating music with 90s digital audio hardware.
 See below for more details on stuff I'm familiar with and what I use in my workflows.
 
