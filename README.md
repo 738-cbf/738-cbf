@@ -11,8 +11,9 @@ Thanks for stopping by!
 ### Languages
 
 [![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML)
-[![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff)](https://en.wikipedia.org/wiki/CSS)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](https://en.wikipedia.org/wiki/CSS)
 [![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](https://www.php.net/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](https://en.wikipedia.org/wiki/JavaScript)
 [![Fortran](https://img.shields.io/badge/Fortran-734F96?logo=fortran&logoColor=fff)](https://fortran-lang.org/)
 [![BlitzBASIC](https://img.shields.io/badge/BlitzBASIC-09db76?logoColor=000)](https://www.blitzbasic.org/forum/index.php)
