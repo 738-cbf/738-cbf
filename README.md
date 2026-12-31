@@ -29,6 +29,7 @@ Thanks for stopping by!
 
 ### Uses
 [![Visual Studio Code](https://img.shields.io/badge/VSCode-0078d7.svg?logo=VSCode&logoColor=white)](https://code.visualstudio.com/)
+[![Google Antigravity](https://custom-icon-badges.demolab.com/badge/Google%20Antigravity-3583EE?logo=google-antigravity&logoColor=fff)](https://antigravity.google/)
 [![OpenCode](https://img.shields.io/badge/OpenCode-000?logo=opencode&logoColor=fff)](https://opencode.ai/)
 [![Codex](https://img.shields.io/badge/Codex-555)](https://openai.com/codex/)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-555?logo=claudecode)](https://claude.com/product/claude-code)
